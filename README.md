@@ -4,14 +4,19 @@ React Native (Expo) Android application for the Bloomify Flower Shop.
 
 Connects to the **same backend** as the website.
 
-## Features
+## Features (Updated)
 - Login / Register (Customer, Farmer, Admin)
-- Browse products
-- Add to cart
-- Farmer stock upload (sends alert)
-- Admin alerts
-- Order history
-- Same API & data as the web version
+- Browse products with filters
+- Product detail with related products
+- Wishlist
+- Cart
+- Farmer stock upload
+- Admin alerts & analytics
+- User profile with saved addresses
+- Order history with delivery info
+- WhatsApp order button
+- Coupons support (via backend)
+- Same API & data as the website
 
 ## Setup
 

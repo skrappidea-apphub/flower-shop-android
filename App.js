@@ -36,6 +36,9 @@ function MainTabs() {
       {user?.role === 'farmer' && <Tab.Screen name="Farmer" component={FarmerScreen} />}
       {user?.role === 'admin' && <Tab.Screen name="Alerts" component={AlertsScreen} />}
       {user && <Tab.Screen name="Orders" component={OrdersScreen} />}
+      {user && <Tab.Screen name="Wishlist" component={WishlistScreen} />}
+      {user && <Tab.Screen name="Profile" component={ProfileScreen} />}
+      {user?.role === 'admin' && <Tab.Screen name="Analytics" component={AnalyticsScreen} />}
     </Tab.Navigator>
   );
 }

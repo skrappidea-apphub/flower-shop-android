@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { View, Text, FlatList, StyleSheet } from 'react-native';
+import { View, Text, FlatList, StyleSheet, TouchableOpacity } from 'react-native';
 import api from '../services/api';
 
 export default function OrdersScreen() {
@@ -19,7 +19,8 @@ export default function OrdersScreen() {
           <View style={styles.card}>
             <Text style={styles.id}>Order #{item.id.slice(0, 8)}</Text>
             <Text style={styles.amount}>₹{item.totalAmount}</Text>
-            <Text style={styles.status}>{item.status}</Text>
+            <Text>Status: {item.status}</Text>
+            {item.deliveryDate && <Text>Delivery: {item.deliveryDate} ({item.deliverySlot})</Text>}
             <Text style={styles.date}>{new Date(item.createdAt).toLocaleDateString()}</Text>
           </View>
         )}
@@ -35,7 +36,6 @@ const styles = StyleSheet.create({
   card: { backgroundColor: '#fff', padding: 14, borderRadius: 10, marginBottom: 10 },
   id: { fontWeight: 'bold' },
   amount: { color: '#e91e63', fontWeight: 'bold', marginVertical: 4 },
-  status: { color: '#4caf50' },
   date: { fontSize: 12, color: '#888', marginTop: 4 },
   empty: { textAlign: 'center', marginTop: 40, color: '#888' },
 });
